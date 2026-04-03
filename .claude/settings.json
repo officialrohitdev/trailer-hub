@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/Rohit/git-project-s/trailer-hub -type d -not -path */node_modules* -not -path */dist*)"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0199ff;
+  --primary-dark: #0082d8;
+  --secondary: #0199ff;
+  --border: #e5e4e7;
+  --text: #f3f4f6;
+  --bg: #16171d;
+
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --paragraph: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 18px/145% var(--paragraph);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --border: #e5e4e7;
+    --text: #f3f4f6;
+    --bg: #16171d;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 50px;
+  line-height: normal;
+
+  @media (min-width: 1536px) {
+    font-size: 70px;
+  }
+}
+
+p {
+  line-height: normal !important;
+}
+
+.btn-primary {
+  color: var(--text);
+  padding: 5px 30px;
+  background-color: var(--primary);
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 40px;
+
+  &:hover {
+    background-color: var(--primary-dark);
+  }
+
+  @media (min-width: 1536px) {
+    min-height: 50px;
+    font-size: 16px;
+  }
+}
+
+.auth-input {
+  height: 40px;
+  font-size: 14px;
+
+  @media (min-width: 1536px) {
+    height: 50px;
+    font-size: 16px;
+  }
+
+}
+
+
+/* Hide scrollbar for horizontal scroll sections */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
